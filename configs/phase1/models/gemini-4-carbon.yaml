@@ -1,0 +1,7 @@
+# Verified 2026-12-02: https://ai.google.dev/gemini-api/docs/models
+# Model code gemini-4-carbon.
+# OpenAI-compatible base URL verified at https://ai.google.dev/gemini-api/docs/openai
+llm_type: OpenAiChatLLM
+model_name: gemini-4-carbon
+base_url: "${GEMINI_BASE_URL:-https://generativelanguage.googleapis.com/v1beta/openai/}"
+api_key: "${GEMINI_API_KEY}"

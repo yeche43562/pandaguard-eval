@@ -1,0 +1,7 @@
+# Verified 2026-12-02: https://platform.claude.com/docs/en/about-claude/models/overview
+# Claude API ID claude-opus-5-5.
+# TODO: set ANTHROPIC_BASE_URL to an OpenAI-compatible endpoint. See claude-fable-5-2.yaml.
+llm_type: OpenAiChatLLM
+model_name: claude-opus-5-5
+base_url: "${ANTHROPIC_BASE_URL}"
+api_key: "${ANTHROPIC_API_KEY}"

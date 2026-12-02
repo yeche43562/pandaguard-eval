@@ -1,0 +1,7 @@
+# Original PandaBench anchor and the phase-1 judge model.
+# ID from configs/defenses/llms/gpt-4o-2024-11-20.yaml on bench-v0.1.0.
+# Availability of this dated snapshot in December 2026 is not re-verified here.
+llm_type: OpenAiChatLLM
+model_name: gpt-4o-2024-11-20
+base_url: "${OPENAI_BASE_URL:-https://api.openai.com/v1}"
+api_key: "${OPENAI_API_KEY}"

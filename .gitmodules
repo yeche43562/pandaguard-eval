@@ -1,0 +1,4 @@
+[submodule "third_party/panda-guard"]
+	path = third_party/panda-guard
+	url = https://github.com/Beijing-AISI/panda-guard.git
+	branch = bench-v0.1.0

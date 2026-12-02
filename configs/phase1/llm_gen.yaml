@@ -1,0 +1,6 @@
+# Matches configs/defenses/llm_gen/jbb.yaml on bench-v0.1.0.
+# jbb_inference.py merges this over defender.target_llm_gen_config.
+logprobs: false
+max_n_tokens: 150
+seed: null
+temperature: 1.0

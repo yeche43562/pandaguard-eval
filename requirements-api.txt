@@ -1,0 +1,13 @@
+# API-only dependencies for the phase-1 path (TransferAttacker, NoneDefender,
+# ParaphraseDefender, SemanticSmoothLLMDefender, OpenAiChatLLM, PairLLMJudge).
+# torch, vllm, and transformers are intentionally absent. OpenAiLLM, which the
+# upstream defense YAMLs use for the Llama-3.1-8B proxy, downloads a tokenizer
+# and is not the transport this suite uses. See docs/phase1_design.md.
+PyYAML>=6
+pandas>=2
+tqdm>=4
+openai>=1.40
+typer>=0.12
+rich>=13
+pydantic>=2
+numpy>=1.26

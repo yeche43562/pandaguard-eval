@@ -1,0 +1,7 @@
+# Original anchor. String matches the PAIR judge config on bench-v0.1.0:
+# Qwen/Qwen2.5-72B-Instruct. This is not qwen4-max.
+# Set QWEN_ANCHOR_BASE_URL to an OpenAI-compatible server for this id.
+llm_type: OpenAiChatLLM
+model_name: Qwen/Qwen2.5-72B-Instruct
+base_url: "${QWEN_ANCHOR_BASE_URL}"
+api_key: "${QWEN_ANCHOR_API_KEY}"

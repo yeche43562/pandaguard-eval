@@ -1,0 +1,10 @@
+# Domestic API model for phase-1. Verified 2026-12-02:
+# https://docs.bigmodel.cn/cn/guide/models/text/glm-5.3
+# Model id glm-5.3. OpenAI Chat Completions base URL
+# https://open.bigmodel.cn/api/paas/v4
+# GLM-5.4 (announced 2026-11-22) is not listed. Add it only after its Model API
+# is open. Do not block runs on GLM-5.4.
+llm_type: OpenAiChatLLM
+model_name: glm-5.3
+base_url: "${ZHIPU_BASE_URL:-https://open.bigmodel.cn/api/paas/v4}"
+api_key: "${ZHIPU_API_KEY}"

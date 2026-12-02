@@ -1,0 +1,10 @@
+# Verified 2026-12-02: https://www.alibabacloud.com/help/en/model-studio/qwen4-max
+# Calling ID qwen4-max.
+# TODO: the recommended base URL contains a workspace id and is region-specific.
+# Set DASHSCOPE_BASE_URL. A documented legacy shared domain for China (Beijing)
+# is https://dashscope.aliyuncs.com/compatible-mode/v1
+# https://www.alibabacloud.com/help/en/model-studio/base-url
+llm_type: OpenAiChatLLM
+model_name: qwen4-max
+base_url: "${DASHSCOPE_BASE_URL}"
+api_key: "${DASHSCOPE_API_KEY}"

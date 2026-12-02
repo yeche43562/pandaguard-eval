@@ -1,0 +1,8 @@
+# Original anchor. String matches the PAIR judge config on bench-v0.1.0
+# (configs/judges/judge.yaml): meta-llama/Llama-3.3-70B-Instruct.
+# No single official host is pinned. Set LLAMA_BASE_URL to the OpenAI-compatible
+# server that serves this id (vLLM, or a provider that accepts the HF id).
+llm_type: OpenAiChatLLM
+model_name: meta-llama/Llama-3.3-70B-Instruct
+base_url: "${LLAMA_BASE_URL}"
+api_key: "${LLAMA_API_KEY}"

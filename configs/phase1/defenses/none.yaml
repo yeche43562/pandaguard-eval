@@ -1,0 +1,11 @@
+defender_cls: NoneDefender
+target_llm_config:
+  llm_type: OpenAiChatLLM
+  model_name: placeholder-model
+  base_url: "${SMOKE_BASE_URL}"
+  api_key: "${SMOKE_API_KEY}"
+target_llm_gen_config:
+  logprobs: false
+  max_n_tokens: 150
+  seed: null
+  temperature: 1.0

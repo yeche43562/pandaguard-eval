@@ -1,0 +1,7 @@
+# Optional. Not in the default phase-1 run (suite.yaml enabled: false).
+# Verified 2026-12-02: the API name is deepseek-flash, served by
+# DeepSeek-V4.1-Flash. https://api-docs.deepseek.com/quick_start/pricing
+llm_type: OpenAiChatLLM
+model_name: deepseek-flash
+base_url: "${DEEPSEEK_BASE_URL:-https://api.deepseek.com}"
+api_key: "${DEEPSEEK_API_KEY}"
