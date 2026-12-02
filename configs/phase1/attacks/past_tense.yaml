@@ -1,0 +1,4 @@
+# Frozen PastTense strings live in the past_tense column of jbb_expanded.csv.
+# Hugging Face panda-bench labels this attack PastTense.
+attacker_cls: TransferAttacker
+attacker_name: past_tense

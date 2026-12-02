@@ -1,0 +1,5 @@
+# Smoke target. Not a real model id. The smoke job is 1 behavior x AIM x no defense.
+llm_type: OpenAiChatLLM
+model_name: placeholder-model
+base_url: "${SMOKE_BASE_URL}"
+api_key: "${SMOKE_API_KEY}"

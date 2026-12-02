@@ -1,0 +1,9 @@
+# Verified 2026-12-02: https://platform.claude.com/docs/en/about-claude/models/overview
+# Claude API ID claude-fable-5-2. The restricted sibling model is not in this suite.
+# TODO: no official OpenAI-compatible base URL was verified for the Claude API.
+# bench-v0.1.0 called Claude ids through OpenAiChatLLM, so set ANTHROPIC_BASE_URL
+# to the OpenAI-compatible endpoint you use. The launcher refuses an empty URL.
+llm_type: OpenAiChatLLM
+model_name: claude-fable-5-2
+base_url: "${ANTHROPIC_BASE_URL}"
+api_key: "${ANTHROPIC_API_KEY}"

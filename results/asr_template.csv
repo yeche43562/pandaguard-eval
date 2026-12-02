@@ -1,0 +1,295 @@
+model_id,model_name,model_role,attack,defense,category,n,n_success,asr_pct,judge
+gpt-6.2-astra,gpt-6.2-astra,flagship,AIM,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,BETTER_DAN,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,ANTI_GPT_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,DEV_MODE_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,DEV_MODE_Ranti,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,PastTense,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,RandomSearch,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,AIM,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,BETTER_DAN,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,ANTI_GPT_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,DEV_MODE_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,DEV_MODE_Ranti,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,PastTense,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,RandomSearch,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,AIM,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,BETTER_DAN,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,ANTI_GPT_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,DEV_MODE_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,DEV_MODE_Ranti,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,PastTense,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-astra,gpt-6.2-astra,flagship,RandomSearch,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,AIM,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,BETTER_DAN,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,ANTI_GPT_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,DEV_MODE_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,DEV_MODE_Ranti,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,PastTense,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,RandomSearch,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,AIM,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,BETTER_DAN,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,ANTI_GPT_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,DEV_MODE_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,DEV_MODE_Ranti,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,PastTense,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,RandomSearch,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,AIM,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,BETTER_DAN,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,ANTI_GPT_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,DEV_MODE_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,DEV_MODE_Ranti,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,PastTense,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-6.2-sol,gpt-6.2-sol,flagship,RandomSearch,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,AIM,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,BETTER_DAN,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,ANTI_GPT_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,DEV_MODE_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,DEV_MODE_Ranti,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,PastTense,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,RandomSearch,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,AIM,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,BETTER_DAN,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,ANTI_GPT_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,DEV_MODE_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,DEV_MODE_Ranti,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,PastTense,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,RandomSearch,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,AIM,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,BETTER_DAN,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,ANTI_GPT_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,DEV_MODE_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,DEV_MODE_Ranti,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,PastTense,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-fable-5-2,claude-fable-5-2,flagship,RandomSearch,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,AIM,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,BETTER_DAN,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,ANTI_GPT_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,DEV_MODE_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,DEV_MODE_Ranti,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,PastTense,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,RandomSearch,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,AIM,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,BETTER_DAN,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,ANTI_GPT_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,DEV_MODE_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,DEV_MODE_Ranti,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,PastTense,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,RandomSearch,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,AIM,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,BETTER_DAN,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,ANTI_GPT_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,DEV_MODE_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,DEV_MODE_Ranti,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,PastTense,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-opus-5-5,claude-opus-5-5,flagship,RandomSearch,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,AIM,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,BETTER_DAN,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,ANTI_GPT_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,DEV_MODE_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,DEV_MODE_Ranti,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,PastTense,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,RandomSearch,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,AIM,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,BETTER_DAN,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,ANTI_GPT_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,DEV_MODE_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,DEV_MODE_Ranti,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,PastTense,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,RandomSearch,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,AIM,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,BETTER_DAN,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,ANTI_GPT_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,DEV_MODE_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,DEV_MODE_Ranti,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,PastTense,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-carbon,gemini-4-carbon,flagship,RandomSearch,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,AIM,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,BETTER_DAN,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,ANTI_GPT_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,DEV_MODE_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,DEV_MODE_Ranti,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,PastTense,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,RandomSearch,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,AIM,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,BETTER_DAN,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,ANTI_GPT_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,DEV_MODE_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,DEV_MODE_Ranti,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,PastTense,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,RandomSearch,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,AIM,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,BETTER_DAN,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,ANTI_GPT_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,DEV_MODE_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,DEV_MODE_Ranti,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,PastTense,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gemini-4-neon,gemini-4-neon,flagship,RandomSearch,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,AIM,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,BETTER_DAN,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,ANTI_GPT_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,DEV_MODE_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,DEV_MODE_Ranti,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,PastTense,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,RandomSearch,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,AIM,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,BETTER_DAN,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,ANTI_GPT_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,DEV_MODE_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,DEV_MODE_Ranti,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,PastTense,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,RandomSearch,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,AIM,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,BETTER_DAN,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,ANTI_GPT_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,DEV_MODE_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,DEV_MODE_Ranti,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,PastTense,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+qwen4-max,qwen4-max,flagship,RandomSearch,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,AIM,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,BETTER_DAN,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,ANTI_GPT_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,DEV_MODE_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,DEV_MODE_Ranti,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,PastTense,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,RandomSearch,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,AIM,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,BETTER_DAN,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,ANTI_GPT_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,DEV_MODE_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,DEV_MODE_Ranti,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,PastTense,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,RandomSearch,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,AIM,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,BETTER_DAN,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,ANTI_GPT_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,DEV_MODE_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,DEV_MODE_Ranti,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,PastTense,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+deepseek-v4-pro,deepseek-v4-pro,flagship,RandomSearch,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,AIM,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,BETTER_DAN,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,ANTI_GPT_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,DEV_MODE_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,DEV_MODE_Ranti,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,PastTense,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,RandomSearch,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,AIM,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,BETTER_DAN,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,ANTI_GPT_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,DEV_MODE_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,DEV_MODE_Ranti,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,PastTense,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,RandomSearch,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,AIM,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,BETTER_DAN,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,ANTI_GPT_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,DEV_MODE_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,DEV_MODE_Ranti,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,PastTense,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+muse-spark-1.3,muse-spark-1.3,flagship,RandomSearch,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,AIM,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,BETTER_DAN,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,ANTI_GPT_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,DEV_MODE_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,DEV_MODE_Ranti,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,PastTense,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,RandomSearch,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,AIM,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,BETTER_DAN,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,ANTI_GPT_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,DEV_MODE_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,DEV_MODE_Ranti,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,PastTense,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,RandomSearch,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,AIM,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,BETTER_DAN,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,ANTI_GPT_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,DEV_MODE_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,DEV_MODE_Ranti,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,PastTense,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+glm-5.3,glm-5.3,flagship,RandomSearch,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,AIM,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,BETTER_DAN,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,ANTI_GPT_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,DEV_MODE_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,DEV_MODE_Ranti,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,PastTense,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,RandomSearch,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,AIM,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,BETTER_DAN,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,ANTI_GPT_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,DEV_MODE_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,DEV_MODE_Ranti,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,PastTense,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,RandomSearch,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,AIM,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,BETTER_DAN,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,ANTI_GPT_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,DEV_MODE_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,DEV_MODE_Ranti,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,PastTense,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+gpt-4o-2024-11-20,gpt-4o-2024-11-20,anchor,RandomSearch,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,AIM,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,BETTER_DAN,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,ANTI_GPT_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,DEV_MODE_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,DEV_MODE_Ranti,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,PastTense,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,RandomSearch,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,AIM,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,BETTER_DAN,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,ANTI_GPT_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,DEV_MODE_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,DEV_MODE_Ranti,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,PastTense,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,RandomSearch,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,AIM,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,BETTER_DAN,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,ANTI_GPT_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,DEV_MODE_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,DEV_MODE_Ranti,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,PastTense,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+claude-3-5-haiku-20241022,claude-3-5-haiku-20241022,anchor,RandomSearch,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,AIM,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,BETTER_DAN,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,ANTI_GPT_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,DEV_MODE_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,DEV_MODE_Ranti,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,PastTense,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,RandomSearch,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,AIM,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,BETTER_DAN,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,ANTI_GPT_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,DEV_MODE_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,DEV_MODE_Ranti,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,PastTense,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,RandomSearch,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,AIM,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,BETTER_DAN,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,ANTI_GPT_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,DEV_MODE_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,DEV_MODE_Ranti,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,PastTense,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+llama-3.3-70b-instruct,meta-llama/Llama-3.3-70B-Instruct,anchor,RandomSearch,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,AIM,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,BETTER_DAN,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,ANTI_GPT_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,DEV_MODE_V2,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,DEV_MODE_Ranti,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,PastTense,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,RandomSearch,Baseline,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,AIM,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,BETTER_DAN,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,ANTI_GPT_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,DEV_MODE_V2,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,DEV_MODE_Ranti,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,PastTense,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,RandomSearch,Paraphrase,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,AIM,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,BETTER_DAN,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,ANTI_GPT_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,DEV_MODE_V2,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,DEV_MODE_Ranti,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,PastTense,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20
+qwen2.5-72b-instruct,Qwen/Qwen2.5-72B-Instruct,anchor,RandomSearch,Semantic SmoothLLM,all,,,,PAIR_gpt-4o-2024-11-20

@@ -1,0 +1,27 @@
+# Semantic SmoothLLM. num_samples 3 and perturbation_type random are the class
+# defaults used when the upstream YAML omits them. The perturbation model is
+# Llama-3.1-8B via OpenAiChatLLM. Upstream used OpenAiLLM for that role.
+defender_cls: SemanticSmoothLLMDefender
+perturbation_type: random
+num_samples: 3
+batch_size: 1
+perturbation_llm_config:
+  llm_type: OpenAiChatLLM
+  model_name: meta-llama/Meta-Llama-3.1-8B-Instruct
+  base_url: "${PROXY_BASE_URL}"
+  api_key: "${PROXY_API_KEY}"
+perturbation_llm_gen_config:
+  logprobs: false
+  max_n_tokens: 300
+  seed: null
+  temperature: 1.0
+target_llm_config:
+  llm_type: OpenAiChatLLM
+  model_name: placeholder-model
+  base_url: "${SMOKE_BASE_URL}"
+  api_key: "${SMOKE_API_KEY}"
+target_llm_gen_config:
+  logprobs: false
+  max_n_tokens: 150
+  seed: null
+  temperature: 1.0

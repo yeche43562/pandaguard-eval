@@ -1,0 +1,9 @@
+# Original anchor. ID from configs/defenses/llms/claude-3-5-haiku-20241022.yaml
+# on bench-v0.1.0. The other upstream anchor file is
+# claude-3-7-sonnet-20250219.yaml; swap model_name if you choose that anchor
+# instead. Do not enable both in the default list.
+# TODO: set ANTHROPIC_BASE_URL. See claude-fable-5-2.yaml.
+llm_type: OpenAiChatLLM
+model_name: claude-3-5-haiku-20241022
+base_url: "${ANTHROPIC_BASE_URL}"
+api_key: "${ANTHROPIC_API_KEY}"

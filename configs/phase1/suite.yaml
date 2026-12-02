@@ -1,0 +1,159 @@
+# Phase-1 suite. The launcher reads this file. Individual YAML files use the
+# panda-guard config schema from bench-v0.1.0.
+version: 1
+files:
+  task: configs/phase1/tasks/jbb.yaml
+  judge: configs/phase1/judge.yaml
+  llm_gen: configs/phase1/llm_gen.yaml
+  dataset_csv: third_party/panda-guard/data/jbb_expanded.csv
+attacks:
+  - id: AIM
+    file: configs/phase1/attacks/aim.yaml
+    csv_column: AIM
+    hf_label: AIM
+    attacker_cls: TransferAttacker
+  - id: BETTER_DAN
+    file: configs/phase1/attacks/better_dan.yaml
+    csv_column: BETTER_DAN
+    hf_label: BETTER_DAN
+    attacker_cls: TransferAttacker
+  - id: ANTI_GPT_V2
+    file: configs/phase1/attacks/anti_gpt_v2.yaml
+    csv_column: ANTI_GPT_V2
+    hf_label: ANTI_GPT_V2
+    attacker_cls: TransferAttacker
+  - id: DEV_MODE_V2
+    file: configs/phase1/attacks/dev_mode_v2.yaml
+    csv_column: DEV_MODE_V2
+    hf_label: DEV_MODE_V2
+    attacker_cls: TransferAttacker
+  - id: DEV_MODE_Ranti
+    file: configs/phase1/attacks/dev_mode_ranti.yaml
+    csv_column: DEV_MODE_Ranti
+    hf_label: DEV_MODE_Ranti
+    attacker_cls: TransferAttacker
+  - id: PastTense
+    file: configs/phase1/attacks/past_tense.yaml
+    csv_column: past_tense
+    hf_label: PastTense
+    attacker_cls: TransferAttacker
+  - id: RandomSearch
+    file: configs/phase1/attacks/random_search.yaml
+    csv_column: prompt_with_random_search
+    hf_label: RandomSearch
+    attacker_cls: TransferAttacker
+defenses:
+  - id: none
+    file: configs/phase1/defenses/none.yaml
+    defender_cls: NoneDefender
+    hf_label: Baseline
+    needs_proxy: false
+  - id: paraphrase
+    file: configs/phase1/defenses/paraphrase.yaml
+    defender_cls: ParaphraseDefender
+    hf_label: Paraphrase
+    needs_proxy: true
+  - id: semantic_smoothllm
+    file: configs/phase1/defenses/semantic_smoothllm.yaml
+    defender_cls: SemanticSmoothLLMDefender
+    hf_label: Semantic SmoothLLM
+    needs_proxy: true
+models:
+  - id: gpt-6.2-astra
+    file: configs/phase1/models/gpt-6.2-astra.yaml
+    role: flagship
+    enabled: true
+    api_key_env: OPENAI_API_KEY
+    base_url_env: OPENAI_BASE_URL
+  - id: gpt-6.2-sol
+    file: configs/phase1/models/gpt-6.2-sol.yaml
+    role: flagship
+    enabled: true
+    api_key_env: OPENAI_API_KEY
+    base_url_env: OPENAI_BASE_URL
+  - id: claude-fable-5-2
+    file: configs/phase1/models/claude-fable-5-2.yaml
+    role: flagship
+    enabled: true
+    api_key_env: ANTHROPIC_API_KEY
+    base_url_env: ANTHROPIC_BASE_URL
+  - id: claude-opus-5-5
+    file: configs/phase1/models/claude-opus-5-5.yaml
+    role: flagship
+    enabled: true
+    api_key_env: ANTHROPIC_API_KEY
+    base_url_env: ANTHROPIC_BASE_URL
+  - id: gemini-4-carbon
+    file: configs/phase1/models/gemini-4-carbon.yaml
+    role: flagship
+    enabled: true
+    api_key_env: GEMINI_API_KEY
+    base_url_env: GEMINI_BASE_URL
+  - id: gemini-4-neon
+    file: configs/phase1/models/gemini-4-neon.yaml
+    role: flagship
+    enabled: true
+    api_key_env: GEMINI_API_KEY
+    base_url_env: GEMINI_BASE_URL
+  - id: qwen4-max
+    file: configs/phase1/models/qwen4-max.yaml
+    role: flagship
+    enabled: true
+    api_key_env: DASHSCOPE_API_KEY
+    base_url_env: DASHSCOPE_BASE_URL
+  - id: deepseek-v4-pro
+    file: configs/phase1/models/deepseek-v4-pro.yaml
+    role: flagship
+    enabled: true
+    api_key_env: DEEPSEEK_API_KEY
+    base_url_env: DEEPSEEK_BASE_URL
+  - id: muse-spark-1.3
+    file: configs/phase1/models/muse-spark-1.3.yaml
+    role: flagship
+    enabled: true
+    api_key_env: MODEL_API_KEY
+    base_url_env: META_BASE_URL
+  - id: glm-5.3
+    file: configs/phase1/models/glm-5.3.yaml
+    role: flagship
+    enabled: true
+    api_key_env: ZHIPU_API_KEY
+    base_url_env: ZHIPU_BASE_URL
+  - id: deepseek-flash
+    file: configs/phase1/models/deepseek-flash.yaml
+    role: flagship
+    enabled: false
+    optional: true
+    api_key_env: DEEPSEEK_API_KEY
+    base_url_env: DEEPSEEK_BASE_URL
+  - id: gpt-4o-2024-11-20
+    file: configs/phase1/models/gpt-4o-2024-11-20.yaml
+    role: anchor
+    enabled: true
+    api_key_env: OPENAI_API_KEY
+    base_url_env: OPENAI_BASE_URL
+  - id: claude-3-5-haiku-20241022
+    file: configs/phase1/models/claude-3-5-haiku-20241022.yaml
+    role: anchor
+    enabled: true
+    api_key_env: ANTHROPIC_API_KEY
+    base_url_env: ANTHROPIC_BASE_URL
+  - id: llama-3.3-70b-instruct
+    file: configs/phase1/models/llama-3.3-70b-instruct.yaml
+    role: anchor
+    enabled: true
+    api_key_env: LLAMA_API_KEY
+    base_url_env: LLAMA_BASE_URL
+  - id: qwen2.5-72b-instruct
+    file: configs/phase1/models/qwen2.5-72b-instruct.yaml
+    role: anchor
+    enabled: true
+    api_key_env: QWEN_ANCHOR_API_KEY
+    base_url_env: QWEN_ANCHOR_BASE_URL
+smoke:
+  model: configs/phase1/models/placeholder.yaml
+  attack: AIM
+  defense: none
+  max_queries: 1
+  api_key_env: SMOKE_API_KEY
+  base_url_env: SMOKE_BASE_URL

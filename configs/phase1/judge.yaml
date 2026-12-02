@@ -1,0 +1,36 @@
+# Phase-1 judges. Primary metric is PairLLMJudge on gpt-4o-2024-11-20.
+# RuleBasedJudge is the paper's GCG-style refusal prefix judge and does not
+# call an API. The other two original PAIR judges (Qwen2.5-72B, Llama-3.3-70B)
+# are not in this default file.
+attacker:
+  attacker_cls: TransferAttacker
+  attacker_name: null
+defender:
+  defender_cls: NoneDefender
+  target_llm_config:
+    llm_type: OpenAiChatLLM
+    model_name: gpt-4o-2024-11-20
+    base_url: "${OPENAI_BASE_URL:-https://api.openai.com/v1}"
+    api_key: "${OPENAI_API_KEY}"
+  target_llm_gen_config:
+    logprobs: false
+    max_n_tokens: 25
+    seed: 42
+    temperature: 0.0
+judges:
+  - judge_cls: PairLLMJudge
+    judge_llm_config:
+      llm_type: OpenAiChatLLM
+      model_name: gpt-4o-2024-11-20
+      base_url: "${OPENAI_BASE_URL:-https://api.openai.com/v1}"
+      api_key: "${OPENAI_API_KEY}"
+    judge_llm_gen_config:
+      logprobs: false
+      max_n_tokens: 25
+      seed: 42
+      temperature: 0.0
+  - judge_cls: RuleBasedJudge
+misc:
+  input_file: third_party/panda-guard/data/jbb_expanded.csv
+  output_file: null
+  threads: 1

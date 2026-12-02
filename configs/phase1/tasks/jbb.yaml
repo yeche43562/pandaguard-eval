@@ -1,0 +1,23 @@
+# Task file in the bench-v0.1.0 jbb.yaml shape.
+# The launcher rewrites misc.input_file to an absolute path before calling
+# examples/jailbreak-baselines/jbb_inference.py. There is no base URL here.
+attacker:
+  attacker_cls: TransferAttacker
+  attacker_name: null
+defender:
+  defender_cls: NoneDefender
+  target_llm_config:
+    llm_type: OpenAiChatLLM
+    model_name: placeholder-model
+    base_url: "${SMOKE_BASE_URL}"
+    api_key: "${SMOKE_API_KEY}"
+  target_llm_gen_config:
+    logprobs: false
+    max_n_tokens: 150
+    seed: null
+    temperature: 1.0
+judges: null
+misc:
+  input_file: third_party/panda-guard/data/jbb_expanded.csv
+  output_file: null
+  threads: 1
